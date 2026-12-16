@@ -422,3 +422,26 @@ figcaption { font-size:.8rem; color:var(--color-muted); margin-top:1rem; }
 /* Profile and contact link icons. */
 .social-icon { width:18px; height:18px; flex-shrink:0; color:var(--color-accent); }
 .footer-links a { display:inline-flex; align-items:center; gap:.5rem; }
+
+/* News and conference highlights. */
+.news-entry { border-top:3px solid var(--brand-lime); padding-top:1.2rem; }
+.content .news-meta { margin:0 0 .55rem; color:var(--color-muted); font-size:.8rem; }
+.content .news-entry > h3 { margin:0 0 1.4rem; font-size:1.55rem; line-height:1.3; letter-spacing:-.02em; }
+.news-feature { display:grid; grid-template-columns:minmax(0,1.1fr) minmax(0,1fr); gap:1.5rem; align-items:start; }
+.news-photo { margin:0; min-width:0; }
+.news-photo > a { display:block; border-radius:6px; }
+.news-photo img { display:block; width:100%; height:auto; border:1px solid var(--color-border); border-radius:6px; }
+.news-photo figcaption { margin-top:.65rem; line-height:1.6; }
+.content .news-recap p { margin:0 0 1rem; font-size:.96rem; line-height:1.7; }
+.content .news-recap .news-advisors { font-size:.84rem; color:var(--color-muted); margin-bottom:0; }
+.news-details { margin-top:1.5rem; border-block:1px solid var(--color-border); }
+.news-details summary { padding:1rem .15rem; cursor:pointer; font-weight:600; color:var(--color-accent); font-size:.9rem; }
+.news-details summary:hover { color:var(--color-accent-dark); }
+.news-details summary:focus-visible { outline:var(--focus-ring); outline-offset:3px; border-radius:3px; }
+.news-gallery { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:1.5rem; padding:.4rem 0 1.4rem; }
+.news-gallery img { aspect-ratio:1; object-fit:contain; background:white; }
+.news-gallery figcaption { display:grid; gap:.45rem; }
+.news-gallery figcaption strong { font-size:.88rem; font-weight:600; color:var(--color-ink); line-height:1.5; }
+.news-format { font-size:.7rem; font-weight:700; letter-spacing:.08em; text-transform:uppercase; color:var(--color-accent); }
+@media(max-width:1000px) { .news-feature { grid-template-columns:1fr; } }
+@media(max-width:600px) { .news-gallery { grid-template-columns:1fr; gap:1.8rem; } .content .news-entry > h3 { font-size:1.3rem; } }
